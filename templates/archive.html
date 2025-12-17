@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategy Archive - Bagsy Trading Intelligence</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <pre class="ascii-art">
+💰 BAGSY TRADING TERMINAL 💰
+
+╔═══════════════════════════════════════════════════════════════╗
+║            📊 TRADING STRATEGY ARCHIVE 📊                     ║
+║        Review Past Sessions • Learn • Optimize • Execute      ║
+╚═══════════════════════════════════════════════════════════════╝
+            </pre>
+            <nav class="nav">
+                <a href="/" class="nav-link">💬 Trade Chat</a>
+                <a href="/archive" class="nav-link active">📊 Strategy Archive</a>
+                <a href="/about" class="nav-link">🎯 About Bagsy</a>
+            </nav>
+        </header>
+
+        <!-- Search and Filter -->
+        <div class="archive-controls">
+            <div class="search-bar">
+                <input
+                    type="text"
+                    id="searchInput"
+                    class="search-input"
+                    placeholder="🔍 Search strategies, tickers, insights..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn" class="btn">Search</button>
+            </div>
+            <div class="filter-controls">
+                <label>Sort by:</label>
+                <select id="sortSelect" class="sort-select">
+                    <option value="recent">Most Recent</option>
+                    <option value="popular">Most Popular (Likes)</option>
+                    <option value="views">Most Viewed</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Conversation List -->
+        <main class="archive-container">
+            <div id="conversationList" class="conversation-list">
+                <div class="loading">Loading trading sessions...</div>
+            </div>
+
+            <div class="pagination">
+                <button id="prevBtn" class="btn" disabled>← Previous</button>
+                <span id="pageInfo" class="page-info">Page 1</span>
+                <button id="nextBtn" class="btn">Next →</button>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>💰 BAGSY AI • Market Domination Through Intelligence • Trading 24/7 📈</p>
+        </footer>
+    </div>
+
+    <script src="/static/archive.js"></script>
+</body>
+</html>

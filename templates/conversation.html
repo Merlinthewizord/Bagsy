@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ conversation.title or "Trading Session" }} - Bagsy Trading Terminal</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <pre class="ascii-art">
+💰 BAGSY TRADING TERMINAL 💰
+            </pre>
+            <nav class="nav">
+                <a href="/" class="nav-link">💬 Trade Chat</a>
+                <a href="/archive" class="nav-link">📊 Strategy Archive</a>
+                <a href="/about" class="nav-link">🎯 About Bagsy</a>
+            </nav>
+        </header>
+
+        <!-- Conversation Details -->
+        <main class="conversation-detail">
+            <div class="conversation-header">
+                <h1>{{ conversation.title or "Trading Session #" + conversation.id|string }}</h1>
+                <div class="conversation-meta">
+                    <span>📅 {{ conversation.created_at }}</span>
+                    <span>👁️ {{ conversation.views }} views</span>
+                    <span>💎 {{ conversation.likes }} saves</span>
+                </div>
+                <div class="conversation-actions">
+                    <button id="likeBtn" class="btn" data-conversation-id="{{ conversation.id }}">
+                        💎 Save Strategy
+                    </button>
+                    <button id="shareBtn" class="btn">🔗 Share</button>
+                </div>
+            </div>
+
+            <div class="conversation-messages">
+                {% for message in conversation.messages %}
+                    {% if message.role == 'user' %}
+                        <div class="message user-message">
+                            <div class="message-header">💼 TRADER</div>
+                            <div class="message-content">{{ message.content }}</div>
+                            <div class="message-time">{{ message.created_at }}</div>
+                        </div>
+                    {% elif message.role == 'assistant' %}
+                        <div class="message assistant-message">
+                            <div class="message-header">💰 BAGSY AI</div>
+                            <div class="message-content">{{ message.content }}</div>
+                            <div class="message-time">{{ message.created_at }}</div>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+
+            <div class="back-link">
+                <a href="/archive" class="btn">← Back to Strategy Archive</a>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>💰 BAGSY AI • Market Domination Through Intelligence • Trading 24/7 📈</p>
+        </footer>
+    </div>
+
+    <script src="/static/conversation.js"></script>
+</body>
+</html>

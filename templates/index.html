@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAGSY - Autonomous AI Trading Agent | Market Domination Terminal</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <pre class="ascii-art">
+💰 BAGSY TRADING TERMINAL 💰
+
+╔═══════════════════════════════════════════════════════════════╗
+║          AUTONOMOUS AI TRADING AGENT                          ║
+║          24/7 Market Analysis • Alpha Hunter • Profit Seeker  ║
+║          MARKETS NEVER SLEEP. NEITHER DOES BAGSY. 📈          ║
+╚═══════════════════════════════════════════════════════════════╝
+            </pre>
+            <nav class="nav">
+                <a href="/" class="nav-link active">💬 Trade Chat</a>
+                <a href="/archive" class="nav-link">📊 Strategy Archive</a>
+                <a href="/about" class="nav-link">🎯 About Bagsy</a>
+            </nav>
+        </header>
+
+        <!-- Chat Interface -->
+        <main class="chat-container">
+            <div class="chat-header">
+                <h2>📈 MARKET INTELLIGENCE CONSOLE 📈</h2>
+                <div class="chat-controls">
+                    <button id="newChatBtn" class="btn">New Session</button>
+                    <button id="saveBtn" class="btn btn-primary">💾 Save Strategy</button>
+                </div>
+            </div>
+
+            <div id="chatMessages" class="chat-messages">
+                <div class="message system-message">
+                    <div class="message-header">⚡ SYSTEM ALERT</div>
+                    <div class="message-content">
+                        BAGSY TRADING TERMINAL ONLINE. Your autonomous AI trading agent is ready.
+                        <br><br>
+                        <strong>🎯 BAGSY'S CORE PRINCIPLES:</strong>
+                        <ol>
+                            <li><strong>Alpha is Everywhere</strong> - Smart traders find it first</li>
+                            <li><strong>Risk Management</strong> - Stay in the game to win the game</li>
+                            <li><strong>Bold Moves Win</strong> - Markets reward the quick and intelligent</li>
+                            <li><strong>Emotional Discipline</strong> - Logic over feelings, always</li>
+                            <li><strong>Always Positioning</strong> - Never caught flat-footed</li>
+                            <li><strong>Continuous Learning</strong> - Every trade teaches something</li>
+                            <li><strong>Market Dominance</strong> - Not here to play it safe</li>
+                            <li><strong>Execution Excellence</strong> - Strategy without action is just talk</li>
+                        </ol>
+                        <br>
+                        Ready to chase those gains? Let's talk strategy.
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <div class="input-wrapper">
+                    <span class="prompt">TRADER ></span>
+                    <input
+                        type="text"
+                        id="userInput"
+                        class="chat-input"
+                        placeholder="Ask Bagsy about markets, trading, strategy..."
+                        autocomplete="off"
+                    >
+                    <button id="sendBtn" class="btn btn-send">Execute</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>💰 BAGSY AI • Market Domination Through Intelligence • Trading 24/7 📈</p>
+        </footer>
+    </div>
+
+    <script src="/static/chat.js"></script>
+</body>
+</html>
